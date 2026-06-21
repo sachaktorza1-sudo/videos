@@ -1,0 +1,19 @@
+# Secrets
+.env.local
+.env
+
+# Sorties & temporaires
+*.mp4
+*.mov
+*.wav
+*.mp3
+plan.json
+_check/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Rushes (ne pas committer des Go de vidéo)
+rushes/*
+!rushes/.gitkeep

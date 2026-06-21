@@ -1,0 +1,43 @@
+{
+  "music": "music.mp3",
+  "fps": 24,
+  "resolution": [1920, 1080],
+  "look": "bw-film",
+  "_tempo": 120.0,
+  "_sections": [
+    {"start": 0.0, "end": 18.0, "label": "intro", "energy": 0.2},
+    {"start": 18.0, "end": 52.0, "label": "build", "energy": 0.6},
+    {"start": 52.0, "end": 70.0, "label": "drop", "energy": 0.95}
+  ],
+  "_drops": [52.0],
+  "_beats": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0],
+  "_downbeats": [0.0, 2.0, 4.0],
+  "segments": [
+    {
+      "clip": "rushes/preparatifs.mov",
+      "in": 12.4,
+      "beats": 6,
+      "speed": 0.5,
+      "zoom": 0.06,
+      "fade_in": 0.8,
+      "fade_out": 0.0,
+      "_moment": "preparation",
+      "_section": "intro",
+      "_quality": 7.8,
+      "_why": "lumiere douce, regard concentre"
+    },
+    {
+      "clip": "rushes/ceremonie.mov",
+      "in": 88.0,
+      "beats": 2,
+      "speed": 1.0,
+      "zoom": 0.0,
+      "fade_in": 0.0,
+      "fade_out": 0.0,
+      "_moment": "kiss",
+      "_section": "drop",
+      "_quality": 9.2,
+      "_why": "moment fort, bien cadre"
+    }
+  ]
+}
